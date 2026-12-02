@@ -65,7 +65,7 @@ This package focuses on local CSV structure and aggregate integrity signals. It 
 
 | Surface | Status |
 |---|---|
-| Agent Skills CLI discovery/install | Local-source install tested; GitHub URL install pending publication; see `TESTING.md` |
+| Agent Skills CLI discovery/install | Public GitHub-source install tested with the Agent Skills CLI for Codex; target runtime not tested; see `TESTING.md` |
 | Claude Code | Portable skill directory; runtime not tested |
 | OpenAI Codex | CLI local install tested; runtime not tested |
 | GitHub Copilot | Portable skill directory; runtime not tested |
@@ -95,3 +95,4 @@ MIT License. The first version was extracted from the maintainer's [`engineering
 ## Contributing
 
 Contributions should include a focused example, tests for executable behavior, clear limits, and no private data or credentials.
+
