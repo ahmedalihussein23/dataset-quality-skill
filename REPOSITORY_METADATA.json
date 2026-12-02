@@ -1,0 +1,12 @@
+{
+  "name": "dataset-quality-skill",
+  "description": "Local CSV integrity profiling for reproducible ML and research workflows.",
+  "visibility": "public",
+  "topics": [
+    "agent-skills",
+    "data-quality",
+    "csv",
+    "machine-learning",
+    "python"
+  ]
+}
